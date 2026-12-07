@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="52 54 312 312" fill="none">
+  <!-- Ícono de DreamMusic: nota musical + bandeja de descarga -->
+  <defs>
+    <linearGradient id="dm-note" x1="140" y1="60" x2="300" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF7B47"/>
+      <stop offset="1" stop-color="#F7385A"/>
+    </linearGradient>
+    <linearGradient id="dm-tray" x1="148" y1="290" x2="306" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3FCDBE"/>
+      <stop offset="1" stop-color="#6FF2E2"/>
+    </linearGradient>
+    <!-- hueco alrededor de la bandeja para separarla de la nota -->
+    <mask id="dm-cut" maskUnits="userSpaceOnUse" x="40" y="40" width="340" height="340">
+      <rect x="40" y="40" width="340" height="340" fill="#fff"/>
+      <path d="M149 276V328a27 27 0 0 0 27 27h102a27 27 0 0 0 27-27V276" stroke="#000" stroke-width="31" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <g fill="url(#dm-note)" mask="url(#dm-cut)">
+    <path d="M135 121Q135 109 147 106L332 62Q346 59 346 73V215H318V124L165 154V272H135Z"/>
+    <circle cx="301" cy="214" r="40"/>
+    <circle cx="113" cy="272" r="42"/>
+  </g>
+  <path d="M149 284V328a27 27 0 0 0 27 27h102a27 27 0 0 0 27-27V284" stroke="url(#dm-tray)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M223 246v70m-32-32 32 32 32-32" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

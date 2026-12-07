@@ -1,0 +1,21 @@
+# Música descargada (local de cada usuario)
+descargas/
+
+# Entorno virtual y cachés de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Compilados de la app de escritorio (PyInstaller)
+build/
+dist/
+*.spec
+build_info.json
+
+# Binarios de terceros (ffmpeg / node): se descargan aparte, ver README
+vendor/
+
+# Archivos personales sueltos
+Captura de pantalla*.png
+Logo DreamMusic con descarga musical.png
+*.zip
